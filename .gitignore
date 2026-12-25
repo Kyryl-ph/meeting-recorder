@@ -1,0 +1,12 @@
+grabaciones/
+copias/
+__pycache__/
+*.log
+*.wav
+*.mp3
+*.parcial
+*.json
+*.lnk
+.env
+modelos/
+motor.txt
